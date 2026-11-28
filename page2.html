@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#0b0c10">
+  <title>Catatan Pribadi | Reza Saputra</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&family=Nunito:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="page2.css">
+  <script src="page2.js" defer></script>
+</head>
+<body class="p2">
+  <canvas id="ash" aria-hidden="true"></canvas>
+  <div class="cracks" aria-hidden="true"><svg viewBox="0 0 100 100" preserveAspectRatio="none"><path pathLength="1" d="M0 18 L9 22 L14 17 L24 26 L30 24"/><path pathLength="1" d="M100 40 L90 44 L86 39 L76 50 L70 47"/><path pathLength="1" d="M20 100 L24 90 L21 84 L30 76"/><path pathLength="1" d="M78 100 L74 92 L80 85 L72 74"/><path pathLength="1" d="M52 0 L50 8 L55 14 L50 22"/><path pathLength="1" d="M0 70 L8 66 L12 72 L22 68"/></svg></div>
+  <div id="ruin-vignette" aria-hidden="true"></div>
+  <div id="scanlines" aria-hidden="true"></div>
+
+  <header class="navbar">
+    <a class="logo" href="#top">▣ IRONTOMB<span>.</span></a>
+    <button class="menu-toggle" id="menu-toggle" aria-label="Buka navigasi" aria-expanded="false">☰</button>
+    <nav class="nav-menu" id="nav-menu">
+      <a href="index.html">← Halaman 1</a><a href="#notes">Catatan</a><a href="#notes" class="nav-cta" id="nav-ruin">Awaken Ruin ✕</a>
+    </nav>
+  </header>
+
+  <main id="top">
+    <section class="section p2-hero">
+      <div class="p2-hero-text">
+      <p class="eyebrow">▣ ARSIP TERTUTUP · IRON TOMB</p>
+      <h1>Catatan <span class="gold-text">Pribadi.</span></h1>
+      <p class="muted p2-sub">Kebalikan dari api yang membakar: tempat sunyi untuk mencatat, menimbang, dan menyimpan hal-hal yang tidak ikut terbakar.</p>
+      <div class="hero-buttons">
+        <a href="#notes" class="btn btn-gold">Buka Arsip ↓</a>
+        <button class="btn btn-glass" id="ruin-toggle" type="button"><span>✦</span> Awaken Ruin</button>
+      </div>
+      </div>
+      <aside class="p2-card" id="p2-card">
+        <div class="p2-card-top"><span>▣ ARCHIVE PROFILE</span><span class="p2-rank">SEALED</span></div>
+        <div class="p2-photo" id="p2-photo">
+          <div class="photo-inner"><span class="mono">RS</span><img src="MySSelf.jpeg" alt="Foto Reza Saputra" onerror="this.remove()"></div>
+          <svg class="photo-cracks" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"><path pathLength="1" d="M50 48 L38 36 L40 24 L28 14 L30 0"/><path pathLength="1" d="M50 48 L64 40 L70 28 L84 22 L100 26"/><path pathLength="1" d="M50 48 L46 62 L34 70 L38 84 L30 100"/><path pathLength="1" d="M50 48 L62 60 L76 62 L80 78 L96 88"/><path pathLength="1" d="M50 48 L22 50 L10 44 L0 52"/></svg>
+        </div>
+        <div class="p2-card-info"><p class="profile-label">NAME / IDENTITY</p><h2>Reza Saputra</h2></div>
+        <p class="p2-quote">"Bahkan yang hancur pun tetap menyimpan bentuknya."</p>
+        <div class="p2-stats"><div><span>CLASS</span><strong>STUDENT</strong></div><div><span>STATE</span><strong id="p2-state">INTACT</strong></div><div><span>NOTES</span><strong>4 FILES</strong></div></div>
+      </aside>
+    </section>
+
+    <section class="section notes" id="notes">
+      <div class="tabs ptabs" role="tablist" aria-label="Partisi">
+        <button class="ptab" role="tab" data-p="1" type="button">PARTISI 1</button>
+        <button class="ptab" role="tab" data-p="2" type="button">PARTISI 2</button>
+      </div>
+      <div class="tabs mtabs" role="tablist" aria-label="Materi">
+        <button class="mtab" role="tab" data-m="1" type="button">MATERI 1</button>
+        <button class="mtab" role="tab" data-m="2" type="button">MATERI 2</button>
+        <button class="mtab wide-btn" id="wide-toggle" type="button" aria-pressed="false">↔ Lebarkan</button>
+      </div>
+      <div class="materi-wrap" id="materi-wrap">
+      <article class="materi" id="mat-p1-m1" data-p="1" data-m="1" hidden>
+        <div class="materi-head"><div><p class="eyebrow">PARTISI 1 / MATERI 1</p><h2>Jejak Pergerakan <span class="gold-text">(Partisi 1)</span></h2></div></div>
+        <div class="materi-body">
+          <h3>Organisasi dan Kaderisasi</h3>
+          <p>Organisasi adalah tempat yang bertujuan sebagai area komunikatif dan untuk sains dan kegiatan serta minat bakat yang sesuai dengan para mahasiswa itu sendiri. Organisasi juga bermanfaat agar mahasiswa dapat mengembangkan soft skill yang mereka punya dan sebagai tempat belajar. Tidak hanya itu,  organisasi juga memberikan peluang untuk berkembang secara pribadi dan membangun jaringan profesional.</p>
+          <blockquote>Tetapi penting agar kita mengelola waktu dan me-manage nya agar tidak terjadi burnout.</blockquote>
+          <ul><li>23 Juli 2016, terbentuknya organisasi HMSI</li><li>22 September 2016, Disahkannya organisasi HMSI</li><li>Bervisi dan misi sebagai tempat kreatif dan inovatif dan adaptif mahasiswa</li></ul>
+        </div>
+      </article>
+      <article class="materi" id="mat-p1-m2" data-p="1" data-m="2" hidden>
+        <div class="materi-head"><div><p class="eyebrow">PARTISI 1 / MATERI 2</p><h2>Budaya Kampus <span class="gold-text">(Partisi 1)</span></h2></div></div>
+        <div class="materi-body">
+          <h3>Sistem Informasi dan Etika</h3>
+          <p>Sistem Informasi adalah perpaduan Teknologi sebagai alat, Manajemen sebagai manusia, dan Bisnis sebagai data yang bertujuan untuk membuat suatu keputusan. Ada juga Etika dalam SI:</p>
+          <blockquote>Sistem Informasi merupakan perpaduan antara organisasi, teknologi dan manusia. Maka dari itu, berbagai pekerjaan yang tersedia sangatlah luas karena SI tidak terikat pada satu bidang.</blockquote>
+          <ul><li></li>Hindari merugikan diri sendiri dan orang lain<li>Selalu jujur dan dapat dipercaya ketika diberikan tanggungjawab</li><li>Hormati Privasi orang lain dan Jaga Kerahasiaan mereka.</li></ul>
+        </div>
+      </article>
+      <article class="materi" id="mat-p2-m1" data-p="2" data-m="1" hidden>
+        <div class="materi-head"><div><p class="eyebrow">PARTISI 2 / MATERI 1</p><h2>Mental Health <span class="gold-text">(Partisi 2)</span></h2></div></div>
+        <div class="materi-body">
+          <h3>Compass Mental Health</h3>
+          <p>Mental health adalah kondisi emosional, psikologis, dan sosial seseorang yang memengaruhi cara mereka berpikir, merasa, dan bertindak. Compass Mental Health adalah pendekatan yang menggabungkan pemahaman tentang kesehatan mental dengan pendekatan praktis untuk mendukung individu dalam menjaga dan memperbaiki kesehatan mental mereka.</p>
+          <blockquote>Penggunaan Compass Mental Health sebagai petunjuk agar diri sendiri dapat melihat kondisi kesehatan mental mereka secara lebih baik.</blockquote>
+          <ul><li>Dalam hal ini, Compass tersebut berfungsi hanya untuk memebantu seseorang mengenali diri mereka lebih baik.</li><li>Jangan ragu untuk mencari bantuan profesional jika diperlukan.</li><li>Kritik Pribadi: Pemateri terlalu "Memaksa" dan TIDAK mengrefleksikan keprofesionalannya.</li></ul>
+        </div>
+      </article>
+      <article class="materi" id="mat-p2-m2" data-p="2" data-m="2" hidden>
+        <div class="materi-head"><div><p class="eyebrow">PARTISI 2 / MATERI 2</p><h2>Public Speaking<span class="gold-text">(Partisi 2)</span></h2></div></div>
+        <div class="materi-body">
+          <h3>Pengertian General</h3>
+          <p>Public speaking adalah kemampuan seseorang untuk menyampaikan pesan atau ide secara efektif dan menarik kepada audiens. Hal ini melibatkan ilmu yang dimana kita mempengaruhi audiens ataupun penonton yang ada dengan kalimat dan aksi tubuh kita.</p>
+          <blockquote>Tujuan utama dari Public Speaking adalah menarik perhatian audiens dan mempengaruhi mereka dengan kata-kata.</blockquote>
+          <ul><li>Limitasi pergerakan kaki tetapi mainkan tangan dan gerak tubuh</li><li>Semangat diri sendiri dapat diprojeksikan terhadap audiens</li><li>Public Speaking bukanlah skill bawaan, melainkan skill yang dipelajari.</li></ul>
+        </div>
+      </article>
+        <div class="pager"><button class="btn btn-glass" id="pg-prev" type="button">← Sebelumnya</button><button class="btn btn-gold" id="pg-next" type="button">Berikutnya →</button></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer"><a href="index.html" class="logo">← Kembali ke Halaman 1</a><p>Sunyi, dingin, dan tetap bertahan.</p><p>© <span id="year"></span> Reza Saputra</p></footer>
+</body>
+</html>
